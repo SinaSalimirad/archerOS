@@ -1,0 +1,12 @@
+# Archiso working directories and generated images
+/build/
+/work/
+/out/
+/*.iso
+/*.iso.sig
+
+# Local editor files
+/.vscode/
+/.idea/
+*.swp
+*~
